@@ -1,29 +1,386 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Protifolio</title>
-    <link rel="shortcut icon" href="./Image/favicon.jpg" type="image/x-icon">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>صيدلية شفاء | توصيل سريع وأدوية أصلية</title>
+  <meta name="description" content="صيدلية شفاء - أدوية أصلية، استشارات صيدلانية، وتوصيل سريع لباب البيت. 3 فروع لخدمتك." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-    <h1>Personal Profile:</h1>
-    <img src="./Image/WhatsApp Image 2025-12-23 at 10.04.22 PM.jpeg" alt="image" width="100px">
-    <img src="https://mir-s3-cdn-cf.behance.net/project_modules/hd/108089180721037.650fb50bd637a.png" alt="image" width="100px">
-    <p>Name: Mustafa Mohamed <br> <em>i'm a university student interested in web development and programming.</em><br>
-    <strong>i'm currently learning HTML and improving my computer and programming skills.</strong><br>
-    <small>i enjoy learning new technologies and building small projects.</small></p>
-    <hr>
-    <h2>Education:</h2>
-    <p>Zagazig University <br> Faculty Of Science <br> Chemistry & Computer Science Department <br>
-    <del>First-Year</del> <del>Second-Year</del> <ins>Third-Year</ins>  </p>
-    <hr>
-    <h3>Hobbies:</h3>
-    <p>Football <br> Anime <br> Games</p>
-    <hr>
-    <h3>Contact:</h3>
-    <a href="https://github.com/mmoouuss15-ship-it" target="_blank">GitHub</a><br>
-    <a href="https://www.linkedin.com/in/moustafa-mohamed-860623363/" target="_self">Linkedin</a><br>
-    <a href="http://instagram.com/mustafamohamed_15/" target="_parent">Instagram</a>
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container nav">
+      <a href="#" class="logo">
+        <img src="./images/logo.jpg" alt="صيدلية شفاء" class="logo-img" />
+        <div>
+          <strong>صيدلية شفاء</strong>
+          <small>أدوية أصلية | توصيل سريع</small>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#home">الرئيسية</a><a href="#services">خدماتنا</a>
+        <a href="#products">منتجاتنا</a><a href="#branches">فروعنا</a><a href="#contact">تواصل</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="#branches" class="btn btn-sm btn-primary">فروعنا</a>
+        <details class="mobile-menu">
+          <summary aria-label="فتح القائمة"><span></span><span></span><span></span></summary>
+          <nav class="mobile-menu-links">
+            <a href="#home">الرئيسية</a><a href="#services">خدماتنا</a><a href="#products">منتجاتنا</a><a href="#branches">فروعنا</a><a href="#contact">تواصل</a>
+          </nav>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="badge">3 فروع | توصيل مجاني للأوردر فوق 50 جنيه</span>
+        <h1>أدويتك الأصلية توصل لحد باب بيتك</h1>
+        <p>
+          صيدلية شفاء بتوفر لك أدوية أصلية، مستحضرات تجميل، وفيتامينات،
+          مع استشارة صيدلانية مجانية، وتوصيل مجاني لأي أوردر فوق 50 جنيه من أقرب فرع ليك.
+        </p>
+        <div class="hero-btns">
+          <a href="#contact" class="btn btn-primary">اطلب دلوقتي</a>
+          <a href="#branches" class="btn btn-outline">شوف الفروع والأرقام</a>
+        </div>
+        <div class="hero-trust">
+          <div>
+            <strong>4</strong>
+            <span>سنوات خبرة</span>
+          </div>
+          <div>
+            <strong>3</strong>
+            <span>فروع</span>
+          </div>
+          <div>
+            <strong>24/7</strong>
+            <span>خدمة طوارئ</span>
+          </div>
+        </div>
+        <div class="social-icons">
+      <a href="https://www.tiktok.com/"><i class="fa-brands fa-tiktok"></i></a>
+      <a href="https://www.instagram.com/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+      <a href="https://www.facebook.com/" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+  </div>
+      </div>
+      <div class="hero-card">
+        <div class="hero-card-inner">
+          <h3>اطلب بسهولة</h3>
+          <p>ابعت صورة الروشتة أو اسم الدواء وهنرد عليك فورًا</p>
+          <ul class="hero-features">
+            <li>✓ أدوية أصلية 100%</li>
+            <li>✓ أسعار منافسة</li>
+            <li>✓ توصيل مجاني فوق 50 جنيه</li>
+            <li>✓ استشارة مجانية</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary btn-full">ابعت طلبك</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section services" id="services">
+    <div class="container">
+      <div class="section-header">
+        <h2>خدماتنا</h2>
+        <p>كل اللي محتاجه لصحتك في مكان واحد</p>
+      </div>
+      <div class="services-grid">
+        <article class="service-card">
+          <img class="category-image" src="./images/صرف روشتات.jpg" alt="prescription" loading="lazy" />
+          <h3>صرف الروشتات</h3>
+          <p>صرف أدوية الروشتات بدقة وسرعة مع مراجعة صيدلانية كاملة.</p>
+        </article>
+        <article class="service-card">
+          <img class="category-image" src="./images/توصيل منزلي.png" alt="delivery" loading="lazy" />
+          <h3>توصيل منزلي</h3>
+          <p>توصيل سريع لباب البيت — مجاني لأي أوردر فوق 50 جنيه.</p>
+        </article>
+        <article class="service-card">
+          <img class="category-image" src="./images/استشارة طبية.jpg" alt="consultation" loading="lazy" />
+          <h3>استشارة صيدلانية</h3>
+          <p>استشارة مجانية من صيادلة متخصصين عن الجرعات والتداخلات الدوائية.</p>
+        </article>
+        <article class="service-card">
+          <img class="category-image" src="./images/نواقص ادوية.jpg" alt="medicine" loading="lazy" />
+          <h3>نواقص أدوية</h3>
+          <p>بنساعدك توفر الأدوية الناقصة ونبلغك فور توفرها أو نوفر بدائل مناسبة.</p>
+        </article>
+        <article class="service-card">
+          <img class="category-image" src="./images/عناية بالبشرة.jpg" alt="care" loading="lazy" />
+          <h3>مستحضرات وعناية</h3>
+          <p>مستحضرات تجميل، عناية بالبشرة، وفيتامينات من ماركات موثوقة.</p>
+        </article>
+        <article class="service-card">
+          <img class="category-image" src="./images/خدمات طوارئ.png" alt="emergency" loading="lazy" />
+          <h3>خدمة طوارئ</h3>
+          <p>متاحين 24 ساعة للطوارئ والأدوية العاجلة.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section class="section products" id="products">
+    <div class="container">
+      <div class="section-header">
+        <h2>أقسام المنتجات</h2>
+        <p>اختر القسم اللي محتاجه</p>
+      </div>
+      <div class="products-grid">
+        <article class="product-card">
+          <img class="category-image" src="./images/أدوية عامة.jpg" alt="medicine" loading="lazy" />
+          <h3>أدوية عامة</h3>
+          <p>مسكنات، مضادات حيوية، وأدوية مزمنة</p>
+        </article>
+        <article class="product-card">
+          <img class="category-image" src="./images/فيتامينات ومكملات.jpg" alt="vitamins" loading="lazy" />
+          <h3>فيتامينات ومكملات</h3>
+          <p>فيتامينات، معادن، ومكملات غذائية</p>
+        </article>
+        <article class="product-card">
+          <img class="category-image" src="./images/عناية بالبشرة.jpg" alt="skincare" loading="lazy" />
+          <h3>عناية بالبشرة</h3>
+          <p>كريمات، واقيات شمس، ومستحضرات طبية للعناية بالبشرة</p>
+        </article>
+        <article class="product-card">
+          <img class="category-image" src="./images/العناية بالأسنان.jpg" alt="dental" loading="lazy" />
+          <h3>العناية بالأسنان</h3>
+          <p>معجون، غسول فم، وفرش أسنان طبية</p>
+        </article>
+        <article class="product-card">
+          <img class="category-image" src="./images/أجهزة طبية.jpg" alt="medical" loading="lazy" />
+          <h3>أجهزة طبية</h3>
+          <p>أجهزة قياس ضغط وسكّر وحرارة</p>
+        </article>
+        <article class="product-card">
+          <img class="category-image" src="./images/مستلزمات أطفال.jpg" alt="baby" loading="lazy" />
+          <h3>مستلزمات أطفال</h3>
+          <p>حليب، حفاضات، وأدوية أطفال</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section class="section how" id="how">
+    <div class="container">
+      <div class="section-header">
+        <h2>ازاي تطلب؟</h2>
+        <p>ثلاث خطوات بسيطة وطلبك هيوصل</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <h3>ابعت طلبك</h3>
+          <p>ابعت صورة الروشتة أو اسم الدواء على واتساب أو من النموذج</p>
+        </div>
+        <div class="step-line"></div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <h3>نأكد ونجهز</h3>
+          <p>الصيدلي بيراجع الطلب ويأكد التوفر والسعر</p>
+        </div>
+        <div class="step-line"></div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <h3>استلم طلبك</h3>
+          <p>توصيل سريع لباب البيت أو استلام من أقرب فرع</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why us -->
+  <section class="section why">
+    <div class="container why-grid">
+      <div class="why-content">
+        <h2>ليه تختار صيدلية شفاء؟</h2>
+        <ul class="why-list">
+          <li>
+            <span class="check">✓</span>
+            <div>
+              <strong>أدوية أصلية مضمونة</strong>
+              <p>نتعامل مع موزعين معتمدين فقط</p>
+            </div>
+          </li>
+          <li>
+            <span class="check">✓</span>
+            <div>
+              <strong>صيادلة متخصصون</strong>
+              <p>استشارة دقيقة قبل صرف أي دواء</p>
+            </div>
+          </li>
+          <li>
+            <span class="check">✓</span>
+            <div>
+              <strong>توصيل مجاني فوق 50 جنيه</strong>
+              <p>توصيل سريع وآمن لباب البيت</p>
+            </div>
+          </li>
+          <li>
+            <span class="check">✓</span>
+            <div>
+              <strong>أسعار مناسبة</strong>
+              <p>أسعار منافسة وثابتة على معظم المنتجات</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <div class="why-box">
+        <div class="why-box-item">
+          <strong>4</strong>
+          <span>سنوات خبرة</span>
+        </div>
+        <div class="why-box-item">
+          <strong>3</strong>
+          <span>فروع</span>
+        </div>
+        <div class="why-box-item">
+          <strong>مجاني</strong>
+          <span>توصيل فوق 50 ج</span>
+        </div>
+        <div class="why-box-item">
+          <strong>24 ساعة</strong>
+          <span>خدمة طوارئ</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Branches -->
+  <section class="section branches" id="branches">
+    <div class="container">
+      <div class="section-header">
+        <h2>فروعنا</h2>
+        <p>3 فروع لخدمتك — اختر الأقرب ليك</p>
+      </div>
+      <div class="branches-grid">
+        <!-- فرع 1 -->
+        <article class="branch-card">
+          <div class="branch-header">
+            <span class="branch-icon"><i class="fa-solid fa-location-dot"></i></span>
+            <h3>الفرع الأول</h3>
+            <p class="branch-address">شارع النيل، بجوار مستشفى النور</p>
+          </div>
+          <div class="branch-phones">
+            <p class="phones-label">أرقام الاتصال:</p>
+            <a href="tel:+201011111111">111 1111 0101</a>
+            <a href="tel:+201022222222">222 2222 0102</a>
+            <a href="tel:+201033333333">333 3333 0103</a>
+          </div>
+          <a href="https://wa.me/201011111111" class="btn btn-whatsapp btn-full" target="_blank" rel="noopener">
+            واتساب الفرع الأول
+          </a>
+        </article>
+
+        <!-- فرع 2 -->
+        <article class="branch-card">
+          <div class="branch-header">
+            <span class="branch-icon"><i class="fa-solid fa-location-dot"></i></span>
+            <h3>الفرع الثاني</h3>
+            <p class="branch-address">شارع الجمهورية، أمام مول المدينة</p>
+          </div>
+          <div class="branch-phones">
+            <p class="phones-label">أرقام الاتصال:</p>
+            <a href="tel:+201044444444">444 4444 0104</a>
+            <a href="tel:+201055555555">555 5555 0105</a>
+            <a href="tel:+201066666666">666 6666 0106</a>
+          </div>
+          <a href="https://wa.me/201044444444" class="btn btn-whatsapp btn-full" target="_blank" rel="noopener">
+            واتساب الفرع الثاني
+          </a>
+        </article>
+
+        <!-- فرع 3 -->
+        <article class="branch-card">
+          <div class="branch-header">
+            <span class="branch-icon"><i class="fa-solid fa-location-dot"></i></span>
+            <h3>الفرع الثالث</h3>
+            <p class="branch-address">حي الزهور، بجوار محطة المترو</p>
+          </div>
+          <div class="branch-phones">
+            <p class="phones-label">أرقام الاتصال:</p>
+            <a href="tel:+201077777777">777 7777 0107</a>
+            <a href="tel:+201088888888">888 8888 0108</a>
+            <a href="tel:+201099999999">999 9999 0109</a>
+          </div>
+          <a href="https://wa.me/201077777777" class="btn btn-whatsapp btn-full" target="_blank" rel="noopener">
+            واتساب الفرع الثالث
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact + Complaints -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <h2>اطلب دلوقتي</h2>
+        <p>ابعتلنا تفاصيل طلبك وهنرد عليك في دقايق</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-form order-whatsapp">
+          <div class="order-icon">💬</div>
+          <h3>اطلب احتياجاتك عبر واتساب</h3>
+          <p>اختار الفرع المناسب ليك واضغط على زر الواتساب لبدء المحادثة مباشرة.</p>
+          <div class="order-branch-links">
+            <a class="btn btn-whatsapp btn-full" href="https://wa.me/201011111111?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%84%D8%A8%D8%A7%D9%8B%20%D9%85%D9%86%20%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9%20%D8%B4%D9%81%D8%A7%D8%A1%20-%20%D8%A7%D9%84%D9%81%D8%B1%D8%B9%20%D8%A7%D9%84%D8%A3%D9%88%D9%84" target="_blank" rel="noopener">اطلب من الفرع الأول</a>
+            <a class="btn btn-whatsapp btn-full" href="https://wa.me/201044444444?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%84%D8%A8%D8%A7%D9%8B%20%D9%85%D9%86%20%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9%20%D8%B4%D9%81%D8%A7%D8%A1%20-%20%D8%A7%D9%84%D9%81%D8%B1%D8%B9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A" target="_blank" rel="noopener">اطلب من الفرع الثاني</a>
+            <a class="btn btn-whatsapp btn-full" href="https://wa.me/201077777777?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%84%D8%A8%D8%A7%D9%8B%20%D9%85%D9%86%20%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9%20%D8%B4%D9%81%D8%A7%D8%A1%20-%20%D8%A7%D9%84%D9%81%D8%B1%D8%B9%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB" target="_blank" rel="noopener">اطلب من الفرع الثالث</a>
+          </div>
+          <small>تقدر تبعت اسم الدواء أو صورة الروشتة داخل المحادثة.</small>
+        </div>
+
+        <div class="contact-info">
+          <div class="info-card">
+            <h3>تواصل سريع</h3>
+            <p class="info-desc">للطلبات والاستفسارات اختر أقرب فرع من قسم الفروع أعلاه</p>
+            <a href="#branches" class="btn btn-outline btn-full" style="margin-top: 12px;">عرض أرقام الفروع</a>
+          </div>
+
+          <!-- شكاوي -->
+          <div class="complaints-box">
+            <h3>الشكاوى والملاحظات</h3>
+            <p>عندك شكوى أو اقتراح؟ ابعتلنا على واتساب وهنرد في أقرب وقت</p>
+            <a href="https://wa.me/201011111111?text=%D8%B4%D9%83%D9%88%D9%89%20/%20%D9%85%D9%84%D8%A7%D8%AD%D8%B8%D8%A9%20%D8%A8%D8%AE%D8%B5%D9%88%D8%B5%20%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9%20%D8%B4%D9%81%D8%A7%D8%A1%3A%0A" class="btn btn-whatsapp btn-full" target="_blank" rel="noopener">
+              إرسال شكوى عبر واتساب
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <img src="./images/logo.jpg" alt="صيدلية شفاء" class="logo-img" />
+          <strong>صيدلية شفاء</strong>
+        </a>
+        <p>أدوية أصلية | استشارة موثوقة | توصيل سريع | 3 فروع</p>
+      </div>
+      <div class="footer-links">
+        <a href="#services">خدماتنا</a>
+        <a href="#products">المنتجات</a>
+        <a href="#branches">الفروع</a>
+        <a href="#contact">تواصل</a>
+      </div>
+      <p class="copyright">&copy; 2026 All Rights Reserved | Created By   <span>SARMAD Team</span></p>
+    </div>
+  </footer>
 </body>
 </html>
